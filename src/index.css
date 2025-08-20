@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+@font-face {
+  font-family: "Friz Quadrata";
+  src: url("/fonts/FrizQuadrata.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
